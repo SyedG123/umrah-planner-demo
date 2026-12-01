@@ -1,39 +1,28 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T10:02:06.132867Z",
+  "generatedAt": "2026-12-01T17:35:41.486470Z",
   "snapshots": [
     {
       "origin": "delhi",
-      "fetchedAt": "2026-11-30T10:02:04.016609",
+      "fetchedAt": "2026-12-01T17:35:39.058788",
       "source": "aviasales",
       "byMonth": {
         "12": [
           {
-            "airline": "Gulf Air",
-            "tier": "fullService",
+            "airline": "Cheapest available",
+            "tier": "lowCost",
             "stops": 1,
             "month": 12,
-            "pricePerPerson": 45838,
+            "pricePerPerson": 50148,
             "departureDate": "2026-12-28T00:00:00.000",
-            "returnDate": "2027-01-18T00:00:00.000"
-          }
-        ],
-        "1": [
-          {
-            "airline": "Gulf Air",
-            "tier": "fullService",
-            "stops": 1,
-            "month": 1,
-            "pricePerPerson": 45831,
-            "departureDate": "2027-01-20T00:00:00.000",
-            "returnDate": "2027-02-10T00:00:00.000"
+            "returnDate": "2027-01-16T00:00:00.000"
           }
         ]
       }
     },
     {
       "origin": "mumbai",
-      "fetchedAt": "2026-11-30T10:02:04.420",
+      "fetchedAt": "2026-12-01T17:35:39.472929",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -62,7 +51,7 @@
     },
     {
       "origin": "hyderabad",
-      "fetchedAt": "2026-11-30T10:02:04.674949",
+      "fetchedAt": "2026-12-01T17:35:39.760028",
       "source": "aviasales",
       "byMonth": {
         "8": [
@@ -80,7 +69,7 @@
     },
     {
       "origin": "lucknow",
-      "fetchedAt": "2026-11-30T10:02:05.687848",
+      "fetchedAt": "2026-12-01T17:35:40.945129",
       "source": "aviasales",
       "byMonth": {
         "12": [
