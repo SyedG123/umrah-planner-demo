@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T17:35:41.486470Z",
+  "generatedAt": "2026-12-02T22:54:25.278003Z",
   "snapshots": [
     {
       "origin": "delhi",
-      "fetchedAt": "2026-12-01T17:35:39.058788",
+      "fetchedAt": "2026-12-02T22:54:23.448522",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -13,7 +13,7 @@
             "tier": "lowCost",
             "stops": 1,
             "month": 12,
-            "pricePerPerson": 50148,
+            "pricePerPerson": 49883,
             "departureDate": "2026-12-28T00:00:00.000",
             "returnDate": "2027-01-16T00:00:00.000"
           }
@@ -22,18 +22,18 @@
     },
     {
       "origin": "mumbai",
-      "fetchedAt": "2026-12-01T17:35:39.472929",
+      "fetchedAt": "2026-12-02T22:54:23.843719",
       "source": "aviasales",
       "byMonth": {
         "12": [
           {
-            "airline": "RJ",
+            "airline": "Etihad Airways",
             "tier": "fullService",
             "stops": 1,
             "month": 12,
-            "pricePerPerson": 36563,
-            "departureDate": "2026-12-15T00:00:00.000",
-            "returnDate": "2027-01-01T00:00:00.000"
+            "pricePerPerson": 42861,
+            "departureDate": "2026-12-05T00:00:00.000",
+            "returnDate": "2026-12-25T00:00:00.000"
           }
         ],
         "9": [
@@ -51,7 +51,7 @@
     },
     {
       "origin": "hyderabad",
-      "fetchedAt": "2026-12-01T17:35:39.760028",
+      "fetchedAt": "2026-12-02T22:54:24.019245",
       "source": "aviasales",
       "byMonth": {
         "8": [
@@ -69,18 +69,18 @@
     },
     {
       "origin": "lucknow",
-      "fetchedAt": "2026-12-01T17:35:40.945129",
+      "fetchedAt": "2026-12-02T22:54:24.848582",
       "source": "aviasales",
       "byMonth": {
         "12": [
           {
-            "airline": "Air India",
-            "tier": "fullService",
+            "airline": "flyadeal",
+            "tier": "lowCost",
             "stops": 1,
             "month": 12,
-            "pricePerPerson": 44614,
-            "departureDate": "2026-12-09T00:00:00.000",
-            "returnDate": "2027-01-07T00:00:00.000"
+            "pricePerPerson": 51819,
+            "departureDate": "2026-12-25T00:00:00.000",
+            "returnDate": "2027-01-14T00:00:00.000"
           }
         ],
         "1": [
