@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T09:02:37.803137Z",
+  "generatedAt": "2026-12-07T10:02:05.810016Z",
   "snapshots": [
     {
       "origin": "delhi",
-      "fetchedAt": "2026-12-06T09:01:27.961815",
+      "fetchedAt": "2026-12-07T10:02:02.390442",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -13,16 +13,16 @@
             "tier": "fullService",
             "stops": 1,
             "month": 12,
-            "pricePerPerson": 49859,
+            "pricePerPerson": 49392,
             "departureDate": "2026-12-28T00:00:00.000",
-            "returnDate": "2027-01-16T00:00:00.000"
+            "returnDate": "2027-01-18T00:00:00.000"
           }
         ]
       }
     },
     {
       "origin": "mumbai",
-      "fetchedAt": "2026-12-06T09:01:28.453782",
+      "fetchedAt": "2026-12-07T10:02:02.944795",
       "source": "aviasales",
       "byMonth": {
         "1": [
@@ -40,9 +40,20 @@
     },
     {
       "origin": "hyderabad",
-      "fetchedAt": "2026-12-06T09:01:28.646640",
+      "fetchedAt": "2026-12-07T10:02:03.290164",
       "source": "aviasales",
       "byMonth": {
+        "12": [
+          {
+            "airline": "Qatar Airways",
+            "tier": "fullService",
+            "stops": 1,
+            "month": 12,
+            "pricePerPerson": 52903,
+            "departureDate": "2026-12-11T00:00:00.000",
+            "returnDate": "2026-12-18T00:00:00.000"
+          }
+        ],
         "2": [
           {
             "airline": "Saudia",
@@ -58,7 +69,7 @@
     },
     {
       "origin": "bengaluru",
-      "fetchedAt": "2026-12-06T09:01:28.986723",
+      "fetchedAt": "2026-12-07T10:02:04.352689",
       "source": "aviasales",
       "byMonth": {
         "4": [
@@ -76,7 +87,7 @@
     },
     {
       "origin": "lucknow",
-      "fetchedAt": "2026-12-06T09:01:29.446225",
+      "fetchedAt": "2026-12-07T10:02:05.111523",
       "source": "aviasales",
       "byMonth": {
         "12": [
