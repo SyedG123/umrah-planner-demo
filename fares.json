@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T11:58:15.941683Z",
+  "generatedAt": "2026-12-09T13:01:02.704071Z",
   "snapshots": [
     {
       "origin": "delhi",
-      "fetchedAt": "2026-12-08T11:58:14.646325",
+      "fetchedAt": "2026-12-09T13:00:59.672309",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -33,7 +33,7 @@
     },
     {
       "origin": "mumbai",
-      "fetchedAt": "2026-12-08T11:58:14.898020",
+      "fetchedAt": "2026-12-09T13:01:00.276776",
       "source": "aviasales",
       "byMonth": {
         "1": [
@@ -51,7 +51,7 @@
     },
     {
       "origin": "hyderabad",
-      "fetchedAt": "2026-12-08T11:58:15.008883",
+      "fetchedAt": "2026-12-09T13:01:00.540225",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -80,7 +80,7 @@
     },
     {
       "origin": "bengaluru",
-      "fetchedAt": "2026-12-08T11:58:15.306383",
+      "fetchedAt": "2026-12-09T13:01:01.067081",
       "source": "aviasales",
       "byMonth": {
         "4": [
@@ -93,23 +93,45 @@
             "departureDate": "2027-04-01T00:00:00.000",
             "returnDate": "2027-04-11T00:00:00.000"
           }
+        ],
+        "7": [
+          {
+            "airline": "Kuwait Airways",
+            "tier": "fullService",
+            "stops": 1,
+            "month": 7,
+            "pricePerPerson": 32925,
+            "departureDate": "2027-07-01T00:00:00.000",
+            "returnDate": "2027-07-11T00:00:00.000"
+          }
+        ],
+        "9": [
+          {
+            "airline": "Kuwait Airways",
+            "tier": "fullService",
+            "stops": 1,
+            "month": 9,
+            "pricePerPerson": 28025,
+            "departureDate": "2027-09-16T00:00:00.000",
+            "returnDate": "2027-09-26T00:00:00.000"
+          }
         ]
       }
     },
     {
       "origin": "lucknow",
-      "fetchedAt": "2026-12-08T11:58:15.616051",
+      "fetchedAt": "2026-12-09T13:01:02.009552",
       "source": "aviasales",
       "byMonth": {
         "12": [
           {
-            "airline": "flyadeal",
+            "airline": "Cheapest available",
             "tier": "lowCost",
             "stops": 1,
             "month": 12,
-            "pricePerPerson": 51824,
-            "departureDate": "2026-12-25T00:00:00.000",
-            "returnDate": "2027-01-14T00:00:00.000"
+            "pricePerPerson": 65667,
+            "departureDate": "2026-12-26T00:00:00.000",
+            "returnDate": "2027-01-15T00:00:00.000"
           }
         ]
       }
