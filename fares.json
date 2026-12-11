@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T15:32:07.316068Z",
+  "generatedAt": "2026-12-11T16:40:08.288542Z",
   "snapshots": [
     {
       "origin": "delhi",
-      "fetchedAt": "2026-12-10T15:31:59.611475",
+      "fetchedAt": "2026-12-11T16:40:04.906234",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -33,7 +33,7 @@
     },
     {
       "origin": "mumbai",
-      "fetchedAt": "2026-12-10T15:32:00.442524",
+      "fetchedAt": "2026-12-11T16:40:05.368776",
       "source": "aviasales",
       "byMonth": {
         "1": [
@@ -62,18 +62,18 @@
     },
     {
       "origin": "hyderabad",
-      "fetchedAt": "2026-12-10T15:32:01.730912",
+      "fetchedAt": "2026-12-11T16:40:05.632612",
       "source": "aviasales",
       "byMonth": {
         "12": [
           {
-            "airline": "Qatar Airways",
+            "airline": "Kuwait Airways",
             "tier": "fullService",
             "stops": 1,
             "month": 12,
-            "pricePerPerson": 52880,
-            "departureDate": "2026-12-11T00:00:00.000",
-            "returnDate": "2026-12-18T00:00:00.000"
+            "pricePerPerson": 56260,
+            "departureDate": "2026-12-13T00:00:00.000",
+            "returnDate": "2026-12-30T00:00:00.000"
           }
         ],
         "2": [
@@ -91,7 +91,7 @@
     },
     {
       "origin": "bengaluru",
-      "fetchedAt": "2026-12-10T15:32:03.404732",
+      "fetchedAt": "2026-12-11T16:40:06.129069",
       "source": "aviasales",
       "byMonth": {
         "7": [
@@ -120,7 +120,7 @@
     },
     {
       "origin": "lucknow",
-      "fetchedAt": "2026-12-10T15:32:06.016626",
+      "fetchedAt": "2026-12-11T16:40:07.653067",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -129,7 +129,7 @@
             "tier": "lowCost",
             "stops": 1,
             "month": 12,
-            "pricePerPerson": 65675,
+            "pricePerPerson": 66505,
             "departureDate": "2026-12-26T00:00:00.000",
             "returnDate": "2027-01-15T00:00:00.000"
           }
