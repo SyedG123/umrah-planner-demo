@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T16:40:08.288542Z",
+  "generatedAt": "2026-12-12T15:43:29.933985Z",
   "snapshots": [
     {
       "origin": "delhi",
-      "fetchedAt": "2026-12-11T16:40:04.906234",
+      "fetchedAt": "2026-12-12T15:43:26.508060",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -33,18 +33,18 @@
     },
     {
       "origin": "mumbai",
-      "fetchedAt": "2026-12-11T16:40:05.368776",
+      "fetchedAt": "2026-12-12T15:43:27.001064",
       "source": "aviasales",
       "byMonth": {
         "1": [
           {
-            "airline": "flynas",
-            "tier": "lowCost",
+            "airline": "OV",
+            "tier": "fullService",
             "stops": 1,
             "month": 1,
-            "pricePerPerson": 33045,
-            "departureDate": "2027-01-04T00:00:00.000",
-            "returnDate": "2027-01-21T00:00:00.000"
+            "pricePerPerson": 47831,
+            "departureDate": "2027-01-02T00:00:00.000",
+            "returnDate": "2027-01-09T00:00:00.000"
           }
         ],
         "2": [
@@ -62,7 +62,7 @@
     },
     {
       "origin": "hyderabad",
-      "fetchedAt": "2026-12-11T16:40:05.632612",
+      "fetchedAt": "2026-12-12T15:43:27.419414",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -71,27 +71,16 @@
             "tier": "fullService",
             "stops": 1,
             "month": 12,
-            "pricePerPerson": 56260,
+            "pricePerPerson": 56258,
             "departureDate": "2026-12-13T00:00:00.000",
             "returnDate": "2026-12-30T00:00:00.000"
-          }
-        ],
-        "2": [
-          {
-            "airline": "Saudia",
-            "tier": "fullService",
-            "stops": 1,
-            "month": 2,
-            "pricePerPerson": 40086,
-            "departureDate": "2027-02-25T00:00:00.000",
-            "returnDate": "2027-03-13T00:00:00.000"
           }
         ]
       }
     },
     {
       "origin": "bengaluru",
-      "fetchedAt": "2026-12-11T16:40:06.129069",
+      "fetchedAt": "2026-12-12T15:43:28.279815",
       "source": "aviasales",
       "byMonth": {
         "7": [
@@ -120,7 +109,7 @@
     },
     {
       "origin": "lucknow",
-      "fetchedAt": "2026-12-11T16:40:07.653067",
+      "fetchedAt": "2026-12-12T15:43:29.460601",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -129,7 +118,7 @@
             "tier": "lowCost",
             "stops": 1,
             "month": 12,
-            "pricePerPerson": 66505,
+            "pricePerPerson": 66525,
             "departureDate": "2026-12-26T00:00:00.000",
             "returnDate": "2027-01-15T00:00:00.000"
           }
