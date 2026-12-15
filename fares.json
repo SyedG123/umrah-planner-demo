@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T15:55:27.254511Z",
+  "generatedAt": "2026-12-15T20:30:25.279987Z",
   "snapshots": [
     {
       "origin": "delhi",
-      "fetchedAt": "2026-12-14T15:55:19.699906",
+      "fetchedAt": "2026-12-15T20:30:19.998887",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -20,20 +20,20 @@
         ],
         "1": [
           {
-            "airline": "Gulf Air",
+            "airline": "Kuwait Airways",
             "tier": "fullService",
-            "stops": 1,
+            "stops": 2,
             "month": 1,
-            "pricePerPerson": 49391,
-            "departureDate": "2027-01-10T00:00:00.000",
-            "returnDate": "2027-01-31T00:00:00.000"
+            "pricePerPerson": 42860,
+            "departureDate": "2027-01-29T00:00:00.000",
+            "returnDate": "2027-02-12T00:00:00.000"
           }
         ]
       }
     },
     {
       "origin": "mumbai",
-      "fetchedAt": "2026-12-14T15:55:20.061405",
+      "fetchedAt": "2026-12-15T20:30:20.572135",
       "source": "aviasales",
       "byMonth": {
         "1": [
@@ -47,13 +47,24 @@
             "returnDate": "2027-01-09T00:00:00.000"
           }
         ],
+        "3": [
+          {
+            "airline": "Kuwait Airways",
+            "tier": "fullService",
+            "stops": 1,
+            "month": 3,
+            "pricePerPerson": 33477,
+            "departureDate": "2027-03-12T00:00:00.000",
+            "returnDate": "2027-03-29T00:00:00.000"
+          }
+        ],
         "2": [
           {
             "airline": "Cheapest available",
             "tier": "lowCost",
             "stops": 1,
             "month": 2,
-            "pricePerPerson": 37988,
+            "pricePerPerson": 37851,
             "departureDate": "2027-02-04T00:00:00.000",
             "returnDate": "2027-02-11T00:00:00.000"
           }
@@ -61,10 +72,39 @@
       }
     },
     {
-      "origin": "bengaluru",
-      "fetchedAt": "2026-12-14T15:55:23.068501",
+      "origin": "hyderabad",
+      "fetchedAt": "2026-12-15T20:30:20.983903",
       "source": "aviasales",
       "byMonth": {
+        "2": [
+          {
+            "airline": "Air India",
+            "tier": "fullService",
+            "stops": 1,
+            "month": 2,
+            "pricePerPerson": 34717,
+            "departureDate": "2027-02-22T00:00:00.000",
+            "returnDate": "2027-03-15T00:00:00.000"
+          }
+        ]
+      }
+    },
+    {
+      "origin": "bengaluru",
+      "fetchedAt": "2026-12-15T20:30:21.831575",
+      "source": "aviasales",
+      "byMonth": {
+        "12": [
+          {
+            "airline": "Gulf Air",
+            "tier": "fullService",
+            "stops": 1,
+            "month": 12,
+            "pricePerPerson": 51404,
+            "departureDate": "2026-12-17T00:00:00.000",
+            "returnDate": "2026-12-30T00:00:00.000"
+          }
+        ],
         "1": [
           {
             "airline": "Kuwait Airways",
