@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T20:30:25.279987Z",
+  "generatedAt": "2026-12-16T12:36:41.334828Z",
   "snapshots": [
     {
       "origin": "delhi",
-      "fetchedAt": "2026-12-15T20:30:19.998887",
+      "fetchedAt": "2026-12-16T12:36:39.660615",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -22,29 +22,29 @@
           {
             "airline": "Kuwait Airways",
             "tier": "fullService",
-            "stops": 2,
+            "stops": 1,
             "month": 1,
-            "pricePerPerson": 42860,
-            "departureDate": "2027-01-29T00:00:00.000",
-            "returnDate": "2027-02-12T00:00:00.000"
+            "pricePerPerson": 42264,
+            "departureDate": "2027-01-10T00:00:00.000",
+            "returnDate": "2027-01-17T00:00:00.000"
           }
         ]
       }
     },
     {
       "origin": "mumbai",
-      "fetchedAt": "2026-12-15T20:30:20.572135",
+      "fetchedAt": "2026-12-16T12:36:39.891833",
       "source": "aviasales",
       "byMonth": {
         "1": [
           {
-            "airline": "OV",
+            "airline": "Kuwait Airways",
             "tier": "fullService",
             "stops": 1,
             "month": 1,
-            "pricePerPerson": 47831,
-            "departureDate": "2027-01-02T00:00:00.000",
-            "returnDate": "2027-01-09T00:00:00.000"
+            "pricePerPerson": 29758,
+            "departureDate": "2027-01-18T00:00:00.000",
+            "returnDate": "2027-02-01T00:00:00.000"
           }
         ],
         "3": [
@@ -53,7 +53,7 @@
             "tier": "fullService",
             "stops": 1,
             "month": 3,
-            "pricePerPerson": 33477,
+            "pricePerPerson": 33486,
             "departureDate": "2027-03-12T00:00:00.000",
             "returnDate": "2027-03-29T00:00:00.000"
           }
@@ -64,7 +64,7 @@
             "tier": "lowCost",
             "stops": 1,
             "month": 2,
-            "pricePerPerson": 37851,
+            "pricePerPerson": 37786,
             "departureDate": "2027-02-04T00:00:00.000",
             "returnDate": "2027-02-11T00:00:00.000"
           }
@@ -73,7 +73,7 @@
     },
     {
       "origin": "hyderabad",
-      "fetchedAt": "2026-12-15T20:30:20.983903",
+      "fetchedAt": "2026-12-16T12:36:40.316351",
       "source": "aviasales",
       "byMonth": {
         "2": [
@@ -82,7 +82,7 @@
             "tier": "fullService",
             "stops": 1,
             "month": 2,
-            "pricePerPerson": 34717,
+            "pricePerPerson": 34726,
             "departureDate": "2027-02-22T00:00:00.000",
             "returnDate": "2027-03-15T00:00:00.000"
           }
@@ -91,7 +91,7 @@
     },
     {
       "origin": "bengaluru",
-      "fetchedAt": "2026-12-15T20:30:21.831575",
+      "fetchedAt": "2026-12-16T12:36:40.639501",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -114,28 +114,6 @@
             "pricePerPerson": 35851,
             "departureDate": "2027-01-13T00:00:00.000",
             "returnDate": "2027-01-26T00:00:00.000"
-          }
-        ],
-        "7": [
-          {
-            "airline": "Kuwait Airways",
-            "tier": "fullService",
-            "stops": 1,
-            "month": 7,
-            "pricePerPerson": 32938,
-            "departureDate": "2027-07-01T00:00:00.000",
-            "returnDate": "2027-07-11T00:00:00.000"
-          }
-        ],
-        "9": [
-          {
-            "airline": "Kuwait Airways",
-            "tier": "fullService",
-            "stops": 1,
-            "month": 9,
-            "pricePerPerson": 28036,
-            "departureDate": "2027-09-16T00:00:00.000",
-            "returnDate": "2027-09-26T00:00:00.000"
           }
         ]
       }
