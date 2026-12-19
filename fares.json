@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T06:51:36.002139Z",
+  "generatedAt": "2026-12-19T06:34:54.693140Z",
   "snapshots": [
     {
       "origin": "delhi",
-      "fetchedAt": "2026-12-18T06:51:34.648345",
+      "fetchedAt": "2026-12-19T06:34:53.390014",
       "source": "aviasales",
       "byMonth": {
         "1": [
@@ -33,20 +33,9 @@
     },
     {
       "origin": "mumbai",
-      "fetchedAt": "2026-12-18T06:51:34.912191",
+      "fetchedAt": "2026-12-19T06:34:53.600993",
       "source": "aviasales",
       "byMonth": {
-        "12": [
-          {
-            "airline": "Gulf Air",
-            "tier": "fullService",
-            "stops": 1,
-            "month": 12,
-            "pricePerPerson": 65778,
-            "departureDate": "2026-12-18T00:00:00.000",
-            "returnDate": "2026-12-25T00:00:00.000"
-          }
-        ],
         "1": [
           {
             "airline": "Kuwait Airways",
@@ -73,7 +62,7 @@
     },
     {
       "origin": "hyderabad",
-      "fetchedAt": "2026-12-18T06:51:35.078633",
+      "fetchedAt": "2026-12-19T06:34:53.728163",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -102,7 +91,7 @@
     },
     {
       "origin": "bengaluru",
-      "fetchedAt": "2026-12-18T06:51:35.301786",
+      "fetchedAt": "2026-12-19T06:34:53.942959",
       "source": "aviasales",
       "byMonth": {
         "1": [
@@ -114,24 +103,6 @@
             "pricePerPerson": 35851,
             "departureDate": "2027-01-13T00:00:00.000",
             "returnDate": "2027-01-26T00:00:00.000"
-          }
-        ]
-      }
-    },
-    {
-      "origin": "lucknow",
-      "fetchedAt": "2026-12-18T06:51:35.713755",
-      "source": "aviasales",
-      "byMonth": {
-        "12": [
-          {
-            "airline": "flynas",
-            "tier": "lowCost",
-            "stops": 1,
-            "month": 12,
-            "pricePerPerson": 69852,
-            "departureDate": "2026-12-18T00:00:00.000",
-            "returnDate": "2026-12-25T00:00:00.000"
           }
         ]
       }
