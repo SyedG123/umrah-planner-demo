@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T06:34:54.693140Z",
+  "generatedAt": "2026-12-20T06:45:01.747362Z",
   "snapshots": [
     {
       "origin": "delhi",
-      "fetchedAt": "2026-12-19T06:34:53.390014",
+      "fetchedAt": "2026-12-20T06:43:50.011980",
       "source": "aviasales",
       "byMonth": {
         "1": [
@@ -33,7 +33,7 @@
     },
     {
       "origin": "mumbai",
-      "fetchedAt": "2026-12-19T06:34:53.600993",
+      "fetchedAt": "2026-12-20T06:43:50.911649",
       "source": "aviasales",
       "byMonth": {
         "1": [
@@ -62,7 +62,7 @@
     },
     {
       "origin": "hyderabad",
-      "fetchedAt": "2026-12-19T06:34:53.728163",
+      "fetchedAt": "2026-12-20T06:43:51.935438",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -91,7 +91,7 @@
     },
     {
       "origin": "bengaluru",
-      "fetchedAt": "2026-12-19T06:34:53.942959",
+      "fetchedAt": "2026-12-20T06:43:53.294695",
       "source": "aviasales",
       "byMonth": {
         "1": [
@@ -100,34 +100,25 @@
             "tier": "fullService",
             "stops": 1,
             "month": 1,
-            "pricePerPerson": 35851,
-            "departureDate": "2027-01-13T00:00:00.000",
-            "returnDate": "2027-01-26T00:00:00.000"
+            "pricePerPerson": 40880,
+            "departureDate": "2027-01-18T00:00:00.000",
+            "returnDate": "2027-01-28T00:00:00.000"
           }
         ]
       }
     },
     {
       "origin": "bengaluru",
-      "fetchedAt": "2026-12-13T14:37:41.275441",
+      "fetchedAt": "2026-12-20T06:43:55.152762",
       "source": "google",
       "byMonth": {
         "1": [
-          {
-            "airline": "Air India",
-            "tier": "fullService",
-            "stops": 1,
-            "month": 1,
-            "pricePerPerson": 51369,
-            "departureDate": "2027-01-09T00:00:00.000",
-            "returnDate": "2027-01-19T00:00:00.000"
-          },
           {
             "airline": "Kuwait Airways",
             "tier": "fullService",
             "stops": 1,
             "month": 1,
-            "pricePerPerson": 38334,
+            "pricePerPerson": 41416,
             "departureDate": "2027-01-23T00:00:00.000",
             "returnDate": "2027-02-02T00:00:00.000"
           }
@@ -136,9 +127,9 @@
           {
             "airline": "IndiGo",
             "tier": "lowCost",
-            "stops": 0,
+            "stops": 1,
             "month": 2,
-            "pricePerPerson": 50989,
+            "pricePerPerson": 49893,
             "departureDate": "2027-02-09T00:00:00.000",
             "returnDate": "2027-02-19T00:00:00.000"
           },
@@ -147,7 +138,7 @@
             "tier": "fullService",
             "stops": 1,
             "month": 2,
-            "pricePerPerson": 50331,
+            "pricePerPerson": 45433,
             "departureDate": "2027-02-23T00:00:00.000",
             "returnDate": "2027-03-05T00:00:00.000"
           }
@@ -158,7 +149,7 @@
             "tier": "fullService",
             "stops": 1,
             "month": 3,
-            "pricePerPerson": 35709,
+            "pricePerPerson": 34066,
             "departureDate": "2027-03-09T00:00:00.000",
             "returnDate": "2027-03-19T00:00:00.000"
           },
@@ -167,7 +158,7 @@
             "tier": "fullService",
             "stops": 1,
             "month": 3,
-            "pricePerPerson": 30984,
+            "pricePerPerson": 34066,
             "departureDate": "2027-03-23T00:00:00.000",
             "returnDate": "2027-04-02T00:00:00.000"
           }
@@ -178,7 +169,7 @@
             "tier": "fullService",
             "stops": 1,
             "month": 4,
-            "pricePerPerson": 30984,
+            "pricePerPerson": 30916,
             "departureDate": "2027-04-09T00:00:00.000",
             "returnDate": "2027-04-19T00:00:00.000"
           },
@@ -187,18 +178,18 @@
             "tier": "fullService",
             "stops": 1,
             "month": 4,
-            "pricePerPerson": 49059,
+            "pricePerPerson": 48850,
             "departureDate": "2027-04-23T00:00:00.000",
             "returnDate": "2027-05-03T00:00:00.000"
           }
         ],
         "5": [
           {
-            "airline": "IndiGo",
-            "tier": "lowCost",
+            "airline": "Saudia",
+            "tier": "fullService",
             "stops": 0,
             "month": 5,
-            "pricePerPerson": 61178,
+            "pricePerPerson": 69707,
             "departureDate": "2027-05-09T00:00:00.000",
             "returnDate": "2027-05-19T00:00:00.000"
           },
@@ -207,7 +198,7 @@
             "tier": "fullService",
             "stops": 1,
             "month": 5,
-            "pricePerPerson": 49596,
+            "pricePerPerson": 51916,
             "departureDate": "2027-05-23T00:00:00.000",
             "returnDate": "2027-06-02T00:00:00.000"
           }
@@ -218,7 +209,7 @@
             "tier": "fullService",
             "stops": 1,
             "month": 6,
-            "pricePerPerson": 43044,
+            "pricePerPerson": 35641,
             "departureDate": "2027-06-09T00:00:00.000",
             "returnDate": "2027-06-19T00:00:00.000"
           },
@@ -227,7 +218,7 @@
             "tier": "fullService",
             "stops": 1,
             "month": 6,
-            "pricePerPerson": 44746,
+            "pricePerPerson": 35641,
             "departureDate": "2027-06-23T00:00:00.000",
             "returnDate": "2027-07-03T00:00:00.000"
           }
