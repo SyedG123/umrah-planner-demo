@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T07:29:28.239636Z",
+  "generatedAt": "2026-12-28T08:25:18.544622Z",
   "snapshots": [
     {
       "origin": "delhi",
-      "fetchedAt": "2026-12-27T07:28:04.976380",
+      "fetchedAt": "2026-12-28T08:25:17.140490",
       "source": "aviasales",
       "byMonth": {
         "1": [
@@ -22,7 +22,7 @@
     },
     {
       "origin": "mumbai",
-      "fetchedAt": "2026-12-27T07:28:05.399705",
+      "fetchedAt": "2026-12-28T08:25:17.433136",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -83,21 +83,28 @@
       }
     },
     {
-      "origin": "chennai",
-      "fetchedAt": "2026-12-27T07:28:05.729523",
+      "origin": "hyderabad",
+      "fetchedAt": "2026-12-28T08:25:17.579698",
       "source": "aviasales",
       "byMonth": {
-        "12": [
+        "2": [
           {
-            "airline": "Kuwait Airways",
+            "airline": "Saudia",
             "tier": "fullService",
             "stops": 1,
-            "month": 12,
-            "pricePerPerson": 60486,
-            "departureDate": "2026-12-31T00:00:00.000",
-            "returnDate": "2027-01-28T00:00:00.000"
+            "month": 2,
+            "pricePerPerson": 48720,
+            "departureDate": "2027-02-14T00:00:00.000",
+            "returnDate": "2027-03-08T00:00:00.000"
           }
-        ],
+        ]
+      }
+    },
+    {
+      "origin": "chennai",
+      "fetchedAt": "2026-12-28T08:25:17.730130",
+      "source": "aviasales",
+      "byMonth": {
         "1": [
           {
             "airline": "Air Arabia",
@@ -107,6 +114,24 @@
             "pricePerPerson": 60022,
             "departureDate": "2027-01-10T00:00:00.000",
             "returnDate": "2027-02-03T00:00:00.000"
+          }
+        ]
+      }
+    },
+    {
+      "origin": "lucknow",
+      "fetchedAt": "2026-12-28T08:25:18.258081",
+      "source": "aviasales",
+      "byMonth": {
+        "3": [
+          {
+            "airline": "Air India",
+            "tier": "fullService",
+            "stops": 1,
+            "month": 3,
+            "pricePerPerson": 50571,
+            "departureDate": "2027-03-17T00:00:00.000",
+            "returnDate": "2027-03-31T00:00:00.000"
           }
         ]
       }
