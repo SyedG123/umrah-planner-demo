@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T08:25:18.544622Z",
+  "generatedAt": "2026-12-29T08:32:23.223190Z",
   "snapshots": [
     {
       "origin": "delhi",
-      "fetchedAt": "2026-12-28T08:25:17.140490",
+      "fetchedAt": "2026-12-29T08:32:19.787552",
       "source": "aviasales",
       "byMonth": {
         "1": [
           {
-            "airline": "Air India Express",
+            "airline": "Air Arabia",
             "tier": "lowCost",
             "stops": 1,
             "month": 1,
-            "pricePerPerson": 44587,
-            "departureDate": "2027-01-19T00:00:00.000",
-            "returnDate": "2027-02-09T00:00:00.000"
+            "pricePerPerson": 47860,
+            "departureDate": "2027-01-20T00:00:00.000",
+            "returnDate": "2027-02-10T00:00:00.000"
           }
         ]
       }
     },
     {
       "origin": "mumbai",
-      "fetchedAt": "2026-12-28T08:25:17.433136",
+      "fetchedAt": "2026-12-29T08:32:20.171101",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -84,7 +84,7 @@
     },
     {
       "origin": "hyderabad",
-      "fetchedAt": "2026-12-28T08:25:17.579698",
+      "fetchedAt": "2026-12-29T08:32:20.748183",
       "source": "aviasales",
       "byMonth": {
         "2": [
@@ -102,7 +102,7 @@
     },
     {
       "origin": "chennai",
-      "fetchedAt": "2026-12-28T08:25:17.730130",
+      "fetchedAt": "2026-12-29T08:32:21.252591",
       "source": "aviasales",
       "byMonth": {
         "1": [
@@ -120,7 +120,7 @@
     },
     {
       "origin": "lucknow",
-      "fetchedAt": "2026-12-28T08:25:18.258081",
+      "fetchedAt": "2026-12-29T08:32:22.509585",
       "source": "aviasales",
       "byMonth": {
         "3": [
