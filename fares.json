@@ -1,28 +1,39 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T08:32:23.223190Z",
+  "generatedAt": "2026-12-30T08:06:35.332792Z",
   "snapshots": [
     {
       "origin": "delhi",
-      "fetchedAt": "2026-12-29T08:32:19.787552",
+      "fetchedAt": "2026-12-30T08:06:33.653117",
       "source": "aviasales",
       "byMonth": {
+        "12": [
+          {
+            "airline": "Gulf Air",
+            "tier": "fullService",
+            "stops": 1,
+            "month": 12,
+            "pricePerPerson": 60288,
+            "departureDate": "2026-12-31T00:00:00.000",
+            "returnDate": "2027-01-28T00:00:00.000"
+          }
+        ],
         "1": [
           {
-            "airline": "Air Arabia",
+            "airline": "Air India Express",
             "tier": "lowCost",
-            "stops": 1,
+            "stops": 2,
             "month": 1,
-            "pricePerPerson": 47860,
-            "departureDate": "2027-01-20T00:00:00.000",
-            "returnDate": "2027-02-10T00:00:00.000"
+            "pricePerPerson": 53813,
+            "departureDate": "2027-01-11T00:00:00.000",
+            "returnDate": "2027-01-19T00:00:00.000"
           }
         ]
       }
     },
     {
       "origin": "mumbai",
-      "fetchedAt": "2026-12-29T08:32:20.171101",
+      "fetchedAt": "2026-12-30T08:06:34.018199",
       "source": "aviasales",
       "byMonth": {
         "12": [
@@ -84,7 +95,7 @@
     },
     {
       "origin": "hyderabad",
-      "fetchedAt": "2026-12-29T08:32:20.748183",
+      "fetchedAt": "2026-12-30T08:06:34.164679",
       "source": "aviasales",
       "byMonth": {
         "2": [
@@ -102,7 +113,7 @@
     },
     {
       "origin": "chennai",
-      "fetchedAt": "2026-12-29T08:32:21.252591",
+      "fetchedAt": "2026-12-30T08:06:34.404222",
       "source": "aviasales",
       "byMonth": {
         "1": [
@@ -120,7 +131,7 @@
     },
     {
       "origin": "lucknow",
-      "fetchedAt": "2026-12-29T08:32:22.509585",
+      "fetchedAt": "2026-12-30T08:06:35.067036",
       "source": "aviasales",
       "byMonth": {
         "3": [
