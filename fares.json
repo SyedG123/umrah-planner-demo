@@ -1,23 +1,12 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T08:07:49.061539Z",
+  "generatedAt": "2027-01-01T08:37:20.356094Z",
   "snapshots": [
     {
       "origin": "delhi",
-      "fetchedAt": "2026-12-31T08:07:46.506946",
+      "fetchedAt": "2027-01-01T08:37:18.613915",
       "source": "aviasales",
       "byMonth": {
-        "12": [
-          {
-            "airline": "Gulf Air",
-            "tier": "fullService",
-            "stops": 1,
-            "month": 12,
-            "pricePerPerson": 60288,
-            "departureDate": "2026-12-31T00:00:00.000",
-            "returnDate": "2027-01-28T00:00:00.000"
-          }
-        ],
         "1": [
           {
             "airline": "Saudia",
@@ -28,25 +17,36 @@
             "departureDate": "2027-01-23T00:00:00.000",
             "returnDate": "2027-02-13T00:00:00.000"
           }
+        ],
+        "6": [
+          {
+            "airline": "Kuwait Airways",
+            "tier": "fullService",
+            "stops": 1,
+            "month": 6,
+            "pricePerPerson": 38692,
+            "departureDate": "2027-06-20T00:00:00.000",
+            "returnDate": "2027-07-04T00:00:00.000"
+          }
+        ],
+        "7": [
+          {
+            "airline": "Kuwait Airways",
+            "tier": "fullService",
+            "stops": 1,
+            "month": 7,
+            "pricePerPerson": 38866,
+            "departureDate": "2027-07-20T00:00:00.000",
+            "returnDate": "2027-08-03T00:00:00.000"
+          }
         ]
       }
     },
     {
       "origin": "mumbai",
-      "fetchedAt": "2026-12-31T08:07:46.927948",
+      "fetchedAt": "2027-01-01T08:37:19.003749",
       "source": "aviasales",
       "byMonth": {
-        "12": [
-          {
-            "airline": "Etihad Airways",
-            "tier": "fullService",
-            "stops": 1,
-            "month": 12,
-            "pricePerPerson": 58974,
-            "departureDate": "2026-12-31T00:00:00.000",
-            "returnDate": "2027-01-30T00:00:00.000"
-          }
-        ],
         "1": [
           {
             "airline": "RJ",
@@ -60,20 +60,31 @@
         ],
         "2": [
           {
-            "airline": "Cheapest available",
-            "tier": "lowCost",
+            "airline": "Gulf Air",
+            "tier": "fullService",
             "stops": 1,
             "month": 2,
-            "pricePerPerson": 48508,
+            "pricePerPerson": 47568,
             "departureDate": "2027-02-05T00:00:00.000",
             "returnDate": "2027-03-07T00:00:00.000"
+          }
+        ],
+        "7": [
+          {
+            "airline": "IndiGo",
+            "tier": "lowCost",
+            "stops": 1,
+            "month": 7,
+            "pricePerPerson": 32991,
+            "departureDate": "2027-07-20T00:00:00.000",
+            "returnDate": "2027-08-03T00:00:00.000"
           }
         ]
       }
     },
     {
       "origin": "hyderabad",
-      "fetchedAt": "2026-12-31T08:07:47.250083",
+      "fetchedAt": "2027-01-01T08:37:19.332042",
       "source": "aviasales",
       "byMonth": {
         "2": [
@@ -90,8 +101,44 @@
       }
     },
     {
+      "origin": "chennai",
+      "fetchedAt": "2027-01-01T08:37:19.456550",
+      "source": "aviasales",
+      "byMonth": {
+        "7": [
+          {
+            "airline": "Kuwait Airways",
+            "tier": "fullService",
+            "stops": 1,
+            "month": 7,
+            "pricePerPerson": 33942,
+            "departureDate": "2027-07-20T00:00:00.000",
+            "returnDate": "2027-08-03T00:00:00.000"
+          }
+        ]
+      }
+    },
+    {
+      "origin": "bengaluru",
+      "fetchedAt": "2027-01-01T08:37:19.601443",
+      "source": "aviasales",
+      "byMonth": {
+        "1": [
+          {
+            "airline": "Gulf Air",
+            "tier": "fullService",
+            "stops": 1,
+            "month": 1,
+            "pricePerPerson": 49689,
+            "departureDate": "2027-01-18T00:00:00.000",
+            "returnDate": "2027-01-28T00:00:00.000"
+          }
+        ]
+      }
+    },
+    {
       "origin": "lucknow",
-      "fetchedAt": "2026-12-31T08:07:48.661399",
+      "fetchedAt": "2027-01-01T08:37:20.105062",
       "source": "aviasales",
       "byMonth": {
         "3": [
